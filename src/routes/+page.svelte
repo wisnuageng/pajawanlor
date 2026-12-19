@@ -25,7 +25,7 @@
     function viewport(element: HTMLElement) {
         const observer = new IntersectionObserver((entries) => {
             if (entries[0].isIntersecting) {
-                countPenduduk.set(3420);
+                countPenduduk.set(1728);
                 countLuas.set(35.519);
                 countDusun.set(4);
             } else {
