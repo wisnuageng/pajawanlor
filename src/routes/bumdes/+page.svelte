@@ -60,9 +60,9 @@
                 <p class="text-body mb-8">
                     Kami membuka peluang kerja sama yang saling menguntungkan bagi pelaku usaha, investor, maupun institusi terkait.
                 </p>
-                <button class="w-full inline-flex justify-center items-center px-6 py-3 rounded-md bg-primary text-on-primary font-medium hover:bg-primary-active transition-colors">
+                <a href="wa.me/6281224948832" class="w-full inline-flex justify-center items-center px-6 py-3 rounded-md bg-primary text-on-primary font-medium hover:bg-primary-active transition-colors">
                     Hubungi Pengurus BUMDes
-                </button>
+                </a>
             </div>
         </section>
 
